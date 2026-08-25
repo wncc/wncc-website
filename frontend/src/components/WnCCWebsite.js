@@ -567,10 +567,10 @@ const HomePage = () => {
             </div>
 
             <div className="grid md:grid-cols-4 gap-6">
-                <StatsCounter label="SOC 2025 Participation" endValue={1700} />
+                <StatsCounter label="SOC 2026 Participation" endValue={1210} />
                 <StatsCounter label="Wiki Articles" endValue={110} />
                 <StatsCounter label="Github Repos" endValue={90} />
-                <StatsCounter label="Years since fomation" endValue={18} />
+                <StatsCounter label="Years since fomation" endValue={19} />
             </div>
 
             <div className="grid md:grid-cols-3 gap-8 mb-12">
@@ -679,7 +679,7 @@ const EventTimeline = () => {
     const timelineItems = [
         {
             title: "Season Kickoff",
-            date: "April 2025",
+            date: "April 2026",
             description: "The new season kicks off with lots of enthusiasm",
             icon: <Star className="w-6 h-6" />,
             color: "from-green-500 to-emerald-700"
@@ -687,21 +687,21 @@ const EventTimeline = () => {
         {
             title: "Seasons of Code",
             date: "May end to July",
-            description: "Flagship Event,8 Week-long",
+            description: "Flagship Event, 8 Week-long",
             icon: <Cpu className="w-6 h-6" />,
             color: "from-blue-500 to-indigo-700"
         },
         {
             title: "DSA Bootcamp",
-            date: "1st June",
+            date: "3rd June",
             description: "8-week Journey to master DSA!",
             icon: <Code className="w-6 h-6" />,
             color: "from-purple-500 to-pink-700"
         },
         {
             title: "Learners' Space",
-            date: "9th June",
-            description: "4-week long | Igniting passion, elevating skills,& unlocking the future of tech!",
+            date: "10th June",
+            description: "4-week long | Igniting passion, elevating skills & unlocking the future of tech!",
             icon: <Code className="w-6 h-6" />,
             color: "from-cyan-500 to-indigo-700"
         }
@@ -751,35 +751,35 @@ const EventsPage = () => {
 
     const events = [
         {
-            title: 'AI ML Hackathon',
-            date: '2025-06-24T20:00:00Z',
-            endDate: '2025-06-30T20:30:00Z',
-            description: 'One of the biggest Hackathon in collab with  KCDH. ',
+            title: 'DSA Bootcamp',
+            date: '2026-06-03T20:00:00Z',
+            endDate: '2026-06-28T20:30:00Z',
+            description: 'A comprehensive Data Structures and Algorithms bootcamp designed to build a strong problem-solving foundation from scratch.',
             location: 'IIT Bombay Campus',
             icon: <Calendar className="w-16 h-16 text-cyan-400" />,
-            category: 'Hackathon',
+            category: 'Bootcamp',
             participants: '',
-            prize: ' To be announced'
+            prize: ''
         },
         {
-            title: 'Coding Circuit',
-            date: '2025-07-30T20:00:00Z',
-            endDate: '2025-08-30T20:00:00Z',
-            description: 'An electrifying, insti-wide contest testing the limits of DSA skills.',
+            title: 'Learner Space',
+            date: '2026-06-10T20:00:00Z',
+            endDate: '2026-08-07T20:00:00Z',
+            description: 'A 4-week long learning program designed to ignite passion, elevate skills, and unlock the future of tech for aspiring developers.',
             location: 'IIT Bombay Campus',
             icon: <Laptop className="w-16 h-16 text-cyan-400" />,
-            category: 'competition',
+            category: 'Bootcamp',
             participants: '',
-            prize: 'To be announced '
+            prize: ''
         },
         {
-            title: 'Fresher Orientation',
-            date: '2025-09-25T00:00:00Z',
-            endDate: '2025-09-28T00:00:00Z',
-            description: "Insti's oldest tech legacy meets fresh energy — fun coding events, chill scenes, and the biggest club vibe!",
+            title: 'Seasons of Code',
+            date: '2026-05-17T00:00:00Z',
+            endDate: '2026-07-17T00:00:00Z',
+            description: "The flagship event of WnCC, an 8-week long project-based learning extravaganza where participants build real-world applications and collaborate with peers to learn showcase their skills",
             location: 'IIT Bombay Campus',
             icon: <Lightbulb className="w-16 h-16 text-cyan-400" />,
-            category: 'Orientation',
+            category: 'Project',
             participants: '',
             prize: ' '
         }
@@ -857,40 +857,40 @@ const ResourcesPage = () => {
             title: 'Getting Started with Webdev',
             category: 'tutorials',
             difficulty: 'LEVEL::INTERMEDIATE',
-            duration: '10 hours',
+            duration: '4 Weeks',
             author: 'WnCC Team',
             icon: <Code className="w-8 h-8" />,
             color: 'from-purple-500 to-pink-500',
-            description: '> Frontend Development\n> React Architecture\n> UI/UX Engineering',
+            description: '> Frontend Development\n> React and Django Architecture\n> UI/UX Engineering',
             tags: ['react', 'javascript', 'frontend'],
 
-            link: 'https://github.com/wncc/Web-Development-LS-24'
+            link: 'https://github.com/wncc/Web-Dev-LS-26'
         },
         {
             title: 'Data Structures and Algorithms',
             category: 'courses',
             difficulty: 'LEVEL::ADVANCED',
-            duration: '20 hours',
+            duration: '8 Weeks',
             author: 'WnCC Team',
             icon: <Brain className="w-8 h-8" />,
             color: 'from-cyan-500 to-blue-500',
             description: '> Algorithm Design\n> Data Structures\n> Problem Solving',
             tags: ['algorithms', 'complexity', 'optimization'],
 
-            link: 'https://github.com/wncc/DSA-LS-24'
+            link: 'https://github.com/wncc/DSA-Bootcamp-2026'
         },
         {
             title: 'Machine Learning Projects',
             category: 'projects',
             difficulty: 'LEVEL::ADVANCED',
-            duration: '15 hours',
+            duration: '4 weeks',
             author: 'WnCC Team',
             icon: <Cpu className="w-8 h-8" />,
             color: 'from-green-500 to-emerald-500',
-            description: '> Neural Networks\n> Deep Learning\n> Data Science',
+            description: '> NLP \n> Deep Learning\n> Data Science',
             tags: ['ml', 'python', 'data-science'],
 
-            link: 'https://github.com/wncc/Machine-Learning-LS-24'
+            link: 'https://github.com/wncc/Machine-Learning-LS-26'
         },
         {
             title: 'GANs and Diffusion Models',
@@ -1263,206 +1263,251 @@ const TeamPage = () => {
 
     const teamMembers = [
         {
-            name: "Veeraditya Karan Parakh",
-            role: "Manager",
-            icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
-            bio: "Hello everyone! I'm Veeraditya, a third-year B.Tech student at IIT Bombay, majoring in Energy science and Engineering. I'm currently the Manager of the Web and Coding Club (WnCC), where I lead initiatives, organize coding sessions, and mentor juniors across various technical domains.\n\n I'm a passionate coder who has been exploring the AI/ML domain for quite some time, constantly learning and building along the way. Outside of tech, I enjoy playing chess, football, and table tennis, and love spending time with friends.",
-            skills: ["AI/ML", "Web-Dev", "Data Science", "Chess"],
-
-            social: {
-                github: "https://github.com/veeradi34",
-                twitter: "https://www.instagram.com/veer3_1/",
-                linkedin:
-                    "https://www.linkedin.com/in/veeraditya-karan-parakh-68a869282/",
-                instagram: "https://www.instagram.com/veer3_1?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
-            },
-
-            imageUrl: "./Images/VEER.jpg",
-            chess: {
-                rating: 1850,
-                lichessUsername: "veer3106",
-            },
-        },
-        {
-            name: "Pratyaksh Bhardwaj",
-            role: "Manager",
-            icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
-            bio: "Hello everyone! I'm Pratyaksh Bhardwaj, a third-year B.Tech student at IIT Bombay, majoring in Metallurgy and Material Science with a minor in Data Science. I'm currently the Manager of the Web and Coding Club, where I lead projects, conduct sessions, and mentor my conveners across various domains.\n\nI'm an enthusiastic coder and was part of the Inter-IIT Tech Contingent in my second year. Outside of tech, I enjoy playing basketball, badminton, and spending time with friends.",
-            skills: [
-                "Machine Learning ",
-                "Web-Dev",
-                "C++",
-                "Django",
-                "React Js",
-                "NodeJs",
-            ],
-
-            social: {
-                github: "https://github.com/Pratyaksh2309",
-                twitter:
-                    "https://www.instagram.com/pratyaksh._.23?igsh=MXF4emhsaGQ4cXplZw==",
-                linkedin:
-                    "https://www.linkedin.com/in/pratyaksh-bhardwaj-b2309ar?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-                instagram: "https://www.instagram.com/pratyaksh._.23?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
-
-            },
-
-            imageUrl: "./Images/Pratyaksh.jpg",
-        },
-        {
-            name: "Abhishek Upadhya",
-            role: "Convener",
-            icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
-            bio: "Hello everyone! I'm Abhishek, a second-year B.Tech student in the Electrical Engineering department at IIT Bombay. I currently serve as a Convener of the Web and Coding Club, where I actively contribute to projects and initiatives aimed at fostering a strong coding culture on campus.\n\nI'm passionate about solving real-world problems and understanding how things work at the most fundamental level. I’m also curious about the mechanics of financial markets and how they operate. Outside of tech, I enjoy going on long cycle rides and playing table tennis. I look forward to contributing to the community in meaningful and impactful ways.",
-            skills: ["C++", "Java", "Python", "Computer Vision", "Computer Architecture", "Equity Analysis"],
-            social: {
-                github: "https://github.com/AbhishekU05",
-                twitter: "",
-                linkedin:
-                    "https://in.linkedin.com/in/abhishek-upadhya-647a58257",
-                instagram:
-                    "https://www.instagram.com/abhisheku05?igsh=MXgxdjcxZWF6cDBsYw==",
-            },
-            imageUrl: "./Images/ABHISHEK.png",
-        },
-        {
-            name: "Aashna Pulla",
-            role: "Convener",
-            icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
-            bio: "Hey everyone! I'm Aashna Pulla, a second-year Computer Science student at IIT Bombay. I'm also a Convener at the Web and Coding Club, where I help run workshops, plan events, and keep the coding culture on campus alive and buzzing.\n\n Outside the tech space, I’m into badminton and absolutely love escape rooms—I’ll take any chance I get to go for one! In my downtime, you’ll probably find me playing the guitar, watching anime, or catching up on sleep (the most underrated hobby ever, honestly).",
-            skills: ["Machine Learning", "Computer Vision", "DSA", "C++"],
-            social: {
-                github: "https://github.com/aashnapulla",
-                twitter: "",
-                linkedin: "https://www.linkedin.com/in/aashna-pulla-26b8b7334/",
-                instagram: "https://www.instagram.com/aashna.p0911/"
-            },
-            imageUrl: "./Images/AASHNA.png",
-        },
-
-        {
-            name: "Mrigank Goel",
-            role: "Convener",
-            icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
-            bio: "Hello everyone! I'm Mrigank Goel, a second-year B.Tech student in Computer Science and Engineering at IIT Bombay. I'm currently a Convener at the Web and Coding Club, where I collaborate on diverse technical projects, help organize sessions, and contribute towards building a strong coding culture in our campus.\n\nI have a deep interest in problem-solving and development, and I'm always curious about how tech can make life more efficient and exciting. Beyond the screen, you'll often find me jogging, playing table tennis, listening to music or chilling out with friends. There’s always something new to try, and I’m all in for the ride.",
-            skills: ["Machine Learning", "Artificial Intelligence", "Competitive Programming", "C++", "Python"],
-            social: {
-                github: "https://github.com/MrigankGoel",
-                twitter: "",
-                linkedin: "https://www.linkedin.com/in/mrigank-goel-327427336?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-                instagram: "https://www.instagram.com/mrigank_goel.964/?utm_source=ig_web_button_share_sheet"
-            },
-            imageUrl: "./Images/MRIGANK.png",
-        }
-        ,
-        {
-            name: "Shivansh Niranjan",
-            role: "Convener",
-            icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
-            bio: "Hey folks, I’m Shivansh Niranjan, a sophomore at IIT Bombay pursuing Energy Science and Engineering. As the Convener of the Web and Coding Club, I actively contribute to various projects, organize sessions, and conduct courses, helping learners clear their doubts.\n\nI'm enthusiastic about exploring diverse technological domains and their integration with fields like entrepreneurship and sustainability. Beyond academics, I enjoy playing cricket, badminton, and sketching. I'm also deeply passionate about sustainability and actively contribute through efforts like tree planting.",
-            skills: ["HTML", "CSS", "JavaScript", "React", "Django", "C++", "Python"],
-            social: {
-                github: "https://github.com/Raghav789-code",
-                twitter: "",
-                linkedin: "https://www.linkedin.com/in/shivansh-niranjan-71766a1ba",
-                instagram: "https://www.instagram.com/shivansh.niranjan.58/?hl=en"
-            },
-            imageUrl: "./Images/shivansh.jpeg",
-        },
-        {
-            name: "Riddhi Yeola",
-            role: "Convener",
-            icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
-            bio: "Hello everyone! I'm Riddhi Yeola, a second-year B.Tech student in civil engineering at IIT Bombay. I'm currently a Convener at the Web and Coding Club, where I engage in a variety of technical initiatives, assistant coordinating workshops and events and actively support the development of a vibrant coding community on campus.\n\nI am deeply driven by curiosity of problem solving and development always exploring innovative ways technology can enhance everyday life outside the digital relief I play athletics, basketball and badminton. And I love long drives, trips and trekking.",
-            skills: ["Machine Learning (CV,NLP)", "DSA", "C++"],
-            social: {
-                github: "https://github.com/Riddhiyeola",
-                twitter: "",
-                linkedin: "https://www.linkedin.com/in/riddhi-yeola-790b03242?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-                instagram: "https://www.instagram.com/mrigank_goel.964/?utm_source=ig_web_button_share_sheet"
-            },
-            imageUrl: "./Images/RIDDHI.png",
-        },
-        {
-            name: "Utkarsh Tanwar",
-            role: "Convener",
-            icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
-            bio: "Hello everyone! I'm Utkarsh Tanwar,a second-year B.Tech student at IIT Bombay of the Web and Coding Club, where I contribute to club initiatives, coordinate sessions, and work on exciting tech projects with fellow enthusiasts.\n\nOutside the world of coding, I love swimming, reading, playing badminton and tennis, and trekking through nature. I'm always eager to explore new places and experience the beauty the world has to offer.\n\nLooking forward to connecting and learning together.",
-            skills: [
-                "Python",
-                "C++",
-                "JavaScript",
-                "Web Development",
-                "Machine Learning",
-                "Django",
-                "Node.js",
-                "React.js"
-            ],
-            social: {
-                github: "https://github.com/icodeforlife24",
-                twitter: "",
-                linkedin: "https://www.linkedin.com/in/utkarsh-tanwar-400b52256?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-                instagram: "https://www.instagram.com/utkarsh_tanwar77?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
-            },
-            imageUrl: "./Images/UTKARSH.png",
-        },
-        {
             name: "Avnish Vijay More",
-            role: "Convener",
+            role: "Manager",
             icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
-            bio: "Hello everyone! I’m Avnish Vijay More, a Civil Engineering undergrad at IIT Bombay and currently serving as a Convener at the Web and Coding Club. I’m passionate about data science, machine learning, and finance, and I thrive on solving real-world challenges through technology and innovation. At the club, I focus on organizing exciting events, collaborating on impactful projects, and nurturing a strong and inclusive coding community on campus.\n\nBeyond the screen, you’ll find me on the football field, vibing to music, or diving into the world of gaming.",
+            bio: "Hello everyone! I’m Avnish Vijay More, a Civil Engineering undergrad at IIT Bombay and currently serving as the Manager at the Web and Coding Club. I’m passionate about data science, machine learning, and finance, and I thrive on solving real-world challenges through technology and innovation. At the club, I focus on organizing exciting events, collaborating on impactful projects, and nurturing a strong and inclusive coding community on campus.\n\nBeyond the screen, you’ll find me on the football field, vibing to music, or diving into the world of gaming..",
             skills: ["Machine Learning", "Deep Learning", "NLP", "Football"],
+
             social: {
                 github: "https://github.com/wejhdy",
                 twitter: "",
                 linkedin: "https://www.linkedin.com/in/avnish-more/",
                 instagram: "https://www.instagram.com/avn1sh.__/"
             },
+
             imageUrl: "./Images/AVNISH.png",
         },
-
-
         {
             name: "Mithra Bijumon",
-            role: "Convener",
+            role: "Manager",
             icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
-            bio: "Hello everyone!\n\nI'm Mithra Bijumon, a second-year B.Tech student in Aerospace Engineering at IIT Bombay. I’m currently part of the Web and Coding Club, where I contribute to technical projects, event coordination, and help conduct workshops and design initiatives aimed at making the coding scene on campus more exciting and accessible.\n\nI'm passionate about problem-solving and full-stack development. I love exploring how design and technology intersect to create engaging user experiences, and I'm always up for a new challenge.\n\nOutside the world of code, I find joy in swimming, badminton, and exploring new places. I'm also someone who values independence and loves working hands-on—whether it’s through coding, brainstorming ideas, or just figuring things out solo or with help.",
-            skills: ["Machine Learning", "Web Development", "App Development", "Generative AI", "Python", "C++"],
+            bio: "Hello everyone! I'm Mithra Bijumon, a third-year B.Tech student in Aerospace Engineering at IIT Bombay and currently the Manager of the Web and Coding Club, where I get to build technical projects, run coding initiatives, and help other students get started with coding. \n\nI love coding and solving problems, experimenting with new technologies, and figuring things out-whether independently or as part of a team.\n\n Outside of tech, I enjoy swimming, badminton, and exploring new places.",
+            skills: [
+                "Machine Learning ",
+                "Web Development",
+                "C++",
+                "Python",
+                "Computer Vision",
+                "NLP",
+            ],
+
             social: {
                 github: "https://github.com/MithraBijumon",
                 twitter: "",
                 linkedin: "http://www.linkedin.com/in/mithra-bijumon-059104301",
                 instagram: "https://www.instagram.com/mithra.bijumon/"
             },
+
             imageUrl: "./Images/MITHRA.png",
         },
         {
-            name: "Nishil Seth Gupta",
+            name: "Divesh Khatwani",
             role: "Convener",
             icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
-            bio: "Hello everyone! I'm Nishil, a second-year B.Tech student in the Civil Engineering department at IIT Bombay and currently a Convener at the Web and Coding Club. I’m involved in driving club initiatives, conducting sessions, and collaborating on projects to promote coding in our campus. My primary interest lies in problem-solving. I enjoy building things from scratch, understanding systems deeply, and sharing that process with others. Outside of tech, I’m a passionate singer, play the guitar, and often spend time painting. I'm always open to new ideas, new people, and new challenges—and I look forward to contributing to the community in meaningful ways.",
-            skills: ["C++", "Python", "DSA", "Design"],
+            bio: "Hi! I’m Divesh, a sophomore in the Centre for Multidisciplinary Education at IIT Bombay. \n\nI enjoy competitive programming, full-stack development, machine learning, finance, game theory, and solving problems that involve logic and mathematics. I’m always excited to learn new technologies and take on challenging projects. \n\nAs a Convener at Web and Coding Club, I enjoy organising events, public speaking, and contributing to the tech culture at IIT Bombay. I love brainstorming ideas, collaborating with people, and finding solutions to challenging problems. \n\nOutside of tech, I enjoy gaming, playing the guitar, singing, and meeting new people.",
+            skills: ["C++", "JavaScript", "React.js", "Express.js", "Competitive Programming", "Machine Learning"],
             social: {
-                github: "https://github.com/Nishil-the-seth",
+                github: "https://github.com/DV-95",
                 twitter: "",
-                linkedin: "https://www.linkedin.com/in/verynise/",
-                instagram: "https://www.instagram.com/the.nishil.the.seth?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                linkedin:
+                    "https://in.linkedin.com/in/divesh-khatwani-12b595275",
+                instagram:
+                    "https://www.instagram.com/divesh_khatwani",
             },
-            imageUrl: "./Images/NISHIL.png",
+            imageUrl: "./Images/DIVESH.jpg",
         },
         {
-            name: "Sarthak Somani",
+            name: "Mehraj Pranami",
             role: "Convener",
             icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
-            bio: "Hello, Sarthak Somani here! I'm from Bangalore and am currently pursuing my Undergrad in the Department of Economics, IIT Bombay.\n\nI consider myself a highly motivated and results driven individual, who thrives at the intersection of Technology and Finance.\n\nAs a Convener of the Web and Coding Club, I work towards the enrichment of the coding culture on campus by driving club initiatives, organising sessions and engaging in projects.\n\nLooking forward to connect and collaborate!",
-            skills: ["Machine Learning", "Data Analytics", "C++", "Python", "R", "SQL"],
+            bio: "Hey! I build stuff - been doing it my whole life. I've worked on many games, hopefully someday you'll play some of them! Making interesting fun projects is what motivates me, as well as said projects reaching the audience that appreciates it. I aim to be an active member of this club and to contribute something to the legacy of this institute. Big hopes for the future, haha. AI/ML has stolen my attention this year, let's see what it entails as I learn to play with it. I also love playing games, lots of them. Excited to build great things as part of the club together. Good people working together produce great outcomes as a result. I am very curious, and excited to learn new skills. \n\nOh and by the way I'm Mehraj Pranami, from MEMS Department at IIT Bombay as an undergraduate. Always ready to have a chat.",
+            skills: ["Machine Learning", "Python", "C#", "C++", "Unity Engine", "Unreal Engine 5", "Rust", "FL Studio"],
             social: {
-                github: "https://github.com/sarthak-somani",
+                github: "https://github.com/Mrp1Dev",
                 twitter: "",
-                linkedin: "https://www.linkedin.com/in/sarthak-somani/",
+                linkedin: "https://www.linkedin.com/in/mehraj-pranami-35162b401",
+                instagram: "https://www.instagram.com/mehrajpranami"
+            },
+            imageUrl: "./Images/MEHRAJ.jpg",
+        },
+
+        {
+            name: "Bhashkar Kumar",
+            role: "Convener",
+            icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
+            bio: "Hello everyone! I'm Bhashkar, a second-year B.Tech student in the Energy Engineering department at IIT Bombay. I'm currently a Convener at the Web and Coding Club, where I contribute to organizing events, running technical programs, and fostering a strong coding culture on campus. I'm always eager to explore diverse technological domains and love the process of making complex concepts approachable for others. Outside of tech, I enjoy playing and watching sports cricket and football especially and you'll often find me at the gym or hunting on some good food.",
+            skills: ["DSA", "C++", "Competitive Programming", "Web Development", "Python"],
+            social: {
+                github: "https://github.com/bhashkarcodes",
+                twitter: "",
+                linkedin: "https://www.linkedin.com/in/bhashkar-kumar-10b4a830b",
+                instagram: "https://www.instagram.com/bhashhhkar_33"
+            },
+            imageUrl: "./Images/BHASKAR.jpeg",
+        }
+        ,
+        {
+            name: "Ankur Kumar",
+            role: "Convener",
+            icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
+            bio: "Hello everyone! I'm Ankur Kumar, a second-year B.Tech student at IIT Bombay, majoring in Aerospace Engineering. I'm currently a Convener of the Web and Coding Club, where I act as PoC for projects, conduct sessions, and actively contribute to projects and activities across various domains. I'm an enthusiastic coder with a keen interest in AI/ML. Outside of tech, I enjoy all kinds of media and I enjoy playing chess, badminton, and spending time with friends.",
+            skills: ["Competitive Programming", "Machine Learning", "DSA", "C++", "Python"],
+            social: {
+                github: "https://github.com/kumarankur-17",
+                twitter: "",
+                linkedin: "https://www.linkedin.com/in/ankur-kumar-583566377",
+                instagram: "https://www.instagram.com/kumarankur1708"
+            },
+            imageUrl: "./Images/ANKUR.jpeg",
+        },
+        {
+            name: "Ritwik Awasthi",
+            role: "Convener",
+            icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
+            bio: "Hello, Ritwik Awasthi here! I am a second year BTech student in Metallurgical Engineering and Materials Science (MEMS) at IIT Bombay. I am currently a convenor for the Web and Coding club where I collaborate on various technical projects, plan events, run workshops and contribute towards promoting the coding culture on campus. Other than academics you might find me playing guitar, vibing to music, playing basketball, or lying on the bed and doomscrolling.",
+            skills: ["SQL", "Python", "C++", "HTML", "CSS", "React"],
+            social: {
+                github: "https://github.com/Ritwik-01",
+                twitter: "",
+                linkedin: "https://www.linkedin.com/in/ritwik-awasthi-59aa79376",
+                instagram: "https://www.instagram.com/ritwik_2507"
+            },
+            imageUrl: "./Images/RITWIK.jpg",
+        },
+        {
+            name: "Aryan Prasad",
+            role: "Convener",
+            icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
+            bio: "Hello everyone! I'm Aryan Prasad, a second year B.Tech student in the Department of Metallurgical Engineering and Materials Science at IIT Bombay. As a member of the Web and Coding Club, I contribute to club projects and initiatives, and conduct sessions. I'm deeply interested in problem solving and machine learning, from building models from scratch to exploring how they solve real world problems. Outside of tech, you'll find me pushing my limits in sprints and field events. Looking forward to learning, building, and collaborating with everyone!",
+            skills: [
+                "Python",
+                "C++",
+                "Machine Learning",
+                "Generative AI",
+                "Web Development"
+            ],
+            social: {
+                github: "https://github.com/rain7x-dev",
+                twitter: "",
+                linkedin: "https://www.linkedin.com/in/aryan-prasad-238391376",
+                instagram: "https://www.instagram.com/aryan7x__"
+            },
+            imageUrl: "./Images/ARYAN.png",
+        },
+        {
+            name: "Harshita Sinha",
+            role: "Convener",
+            icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
+            bio: "Hey everyone! I'm Harshita Sinha, a second-year student at IIT Bombay and currently a Convener at the Web and Coding Club (WnCC). At WnCC, I help organize workshops, bootcamps, and coding events, while also working on technical initiatives that make learning programming more engaging and accessible for students across campus. \n\n Whether it's solving challenging problems, building projects, or planning learning resources for students, I love exploring how technology can be used to create meaningful impact.\n\nOutside academics and coding, I enjoy discovering new music, watching disney movies, and spending time with friends. You'll also often find me brainstorming ideas for the next project, event, or challenge to take on",
+            skills: ["Machine Learning", "Deep Learning", "DSA", "C++", "Python", "Computer Vision"],
+            social: {
+                github: "https://github.com/HarshitaSinha3116",
+                twitter: "",
+                linkedin: "https://www.linkedin.com/in/harshita-sinha-08068a373",
+                instagram: "https://www.instagram.com/harshita61132"
+            },
+            imageUrl: "./Images/HARSHITA.jpg",
+        },
+
+
+        {
+            name: "Jahanvi Gahlout",
+            role: "Convener",
+            icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
+            bio: "Hello everyone! I'm Jahanvi Gahlout, a second-year Electrical Engineering undergrad at IIT Bombay. I currently serve as a Volunteer at the Web and Coding Club. I'm passionate about programming and building things, and I love diving into CTFs to sharpen my problem-solving skills. At the club, I focus on contributing to technical projects and helping organize and run events. Beyond the screen, you'll find me cycling, playing badminton, or lost in a good comic book.",
+            skills: ["Java", "C++", "JavaScript", "React", "Python", "Linux"],
+            social: {
+                github: "https://github.com/smolhands._",
+                twitter: "",
+                linkedin: "http://www.linkedin.com/in/jahanvi-gahlout-481707404",
+                instagram: "https://www.instagram.com/bettercallgahlout._"
+            },
+            imageUrl: "./Images/JAHNAVI.jpeg",
+        },
+        {
+            name: "Dhruvilgiri Goswami",
+            role: "Convener",
+            icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
+            bio: "Hi everyone! I’m Dhruvil Goswami, a second-year B.Tech student in Civil Engineering at IIT Bombay, and currently the Convenor of the Web and Coding Club (WNCC). I get to work on technical projects, explore new technologies, and help make coding a little less scary for everyone around me. 😄\n\nI enjoy coding, problem-solving, and building things, especially when they involve figuring out why something isn’t working five minutes before the deadline.\n\nOutside tech, I like Badminton, Cricket,playing games exploring new places, and hanging out with friends.",
+            skills: ["C++", "Python", "Problem Solving", "Machine Learning"],
+            social: {
+                github: "https://github.com/dhruvilgoswami35-dot",
+                twitter: "",
+                linkedin: "https://www.linkedin.com/in/goswami-dhruvil-bb349b373",
+                instagram: "https://www.instagram.com/dhruva_207"
+            },
+            imageUrl: "./Images/DHRUVIL.jpg",
+        },
+        {
+            name: "Shashank Choudhary",
+            role: "Convener",
+            icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
+            bio: "Hello everyone! I'm Shashank Choudhary, a second-year B.Tech student in Chemical Engineering at IIT Bombay. I'm currently a volunteer at the Web and Coding Club, where I try to contribute towards building a stronger coding culture on campus. I have a deep curiosity for exploring new things in tech, from generative AI to whatever's making waves in the field. I enjoy problem-solving, and don't mind spending hours working through a tricky challenge until it clicks. Beyond the screen, you'll find me playing cricket , deep into an esports tournament, or editing videos. There's always something new to try, and I'm all in for the ride.",
+            skills: ["Python", "DSA", "C++", "Generative AI"],
+            social: {
+                github: "https://github.com/shashankc2408",
+                twitter: "",
+                linkedin: "https://www.linkedin.com/in/shashank-choudhary-6954a0378",
+                instagram: "https://www.instagram.com/_shashank_iitb"
+            },
+            imageUrl: "./Images/SHASHANK.jpg",
+        },
+        {
+            name: "Karan Singh Rajput",
+            role: "Convener",
+            icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
+            bio: "Hello everyone! I'm  Karan, a sophomore pursuing my B.Tech in Metallurgical Engineering and Material Science at IIT Bombay. Alongside my academics, I serve as a Convener for the Web and Coding Club, where I collaborate on diverse technical projects, help organize sessions, and contribute towards building a strong coding culture in our campus. My primary interest lies in problem-solving. I enjoy building things, understanding systems deeply, and sharing that process with others. Beside coding, I like staying active through sports or catching up with friends. I enjoy the process of learning new things and always up for the next challenge.",
+            skills: ["Machine Learning", "Web Development", "C++", "Python", "SQL"],
+            social: {
+                github: "https://github.com/KaranSingh-07",
+                twitter: "",
+                linkedin: "https://www.linkedin.com/in/karan-singh-295633370",
                 instagram: ""
             },
-            imageUrl: "./Images/SARTHAK.png",
+            imageUrl: "./Images/KARAN.jpeg",
+        },
+        {
+            name: "Om Dadoo",
+            role: "Convener",
+            icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
+            bio: "Hello everyone, I am Om Dadoo 2nd year Btech in Engineering Physics, I am a convener for the web and coding club where we work to make fun tech events for all of you. I like to explore the details behind how everything works. Looking forward to exploring and learning together.",
+            skills: ["Machine Learning", "Artificial Intelligence", "C++", "Python"],
+            social: {
+                github: "https://github.com/aom12345",
+                twitter: "",
+                linkedin: "https://www.linkedin.com/in/om-dadoo-872018373",
+                instagram: "https://www.instagram.com/omdadoo186"
+            },
+            imageUrl: "./Images/OM.jpg",
+        },
+        {
+            name: "Riya Jain",
+            role: "Convener",
+            icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
+            bio: "Hey everyone! I’m Riya Jain, a sophomore in Applied Geophysics. I’m a Convener at the Web and Coding Club, where I love putting together events and workshops for the community. I’m someone who likes to dive deep into the fundamentals and truly understand how things work. When I'm away from my laptop, you can usually find me playing sports, painting, or out exploring random places!",
+            skills: ["Machine Learning", "Computer Vision", "C++", "Python", "HTML", "JavaScript"],
+            social: {
+                github: "https://github.com/riyajain102",
+                twitter: "",
+                linkedin: "https://www.linkedin.com/in/riya-jain-4903b5388",
+                instagram: "https://www.instagram.com/riyajain_102"
+            },
+            imageUrl: "./Images/RIYA.jpg",
+        },
+        {
+            name: "Arham Bandi",
+            role: "Convener",
+            icon: <MessageCircle className="w-12 h-12 text-cyan-400" />,
+            bio: "Hello, I’m Arham Bandi, a sophomore studying Mechanical Engineering at IIT Bombay. If you’ve made it this far, you’ve already spent more energy reading this bio than I probably spent writing it.\n\n But anyway, I love building things and exploring new technologies that could help solve real-world problems—or make me rich (yes, I’m talking about AI/ML). I’m generally curious about random things, enjoy reading about new stuff, and like keeping myself busy with anything that seems interesting enough. Other than that, I love watching tennis and F1, and I hope you have a great year with the WnCC team!",
+            skills: ["Machine Learning", "Data Analytics", "C++", "Python", "Claude"],
+            social: {
+                github: "https://github.com/bandiarham07-bot",
+                twitter: "",
+                linkedin: "https://www.linkedin.com/in/arham-bandi",
+                instagram: "https://www.instagram.com/arhambandi"
+            },
+            imageUrl: "./Images/ARHAM.jpg",
         }];
 
     useEffect(() => {
@@ -1919,8 +1964,8 @@ const ContactPage = () => {
                         </h3>
                         <div className="space-y-3 font-mono">
                             <p className="text-gray-300">email: wncc@iitb.ac.in</p>
-                            <p className="text-gray-300">managers: Veeraditya Karan Parakh , Pratyaksh Bhardwaj</p>
-                            <p className="text-gray-300">phone: +91 9449007525/9662201929</p>
+                            <p className="text-gray-300">managers: Avnish Vijay Morey, Mithra Bijumon</p>
+                            <p className="text-gray-300">phone: +91 9167339950/8762070856</p>
                         </div>
                     </Card>
 
