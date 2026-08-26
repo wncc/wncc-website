@@ -94,7 +94,7 @@ const Footer = () => {
 
             <div className="container mx-auto mt-8 pt-8 border-t border-cyan-500/20 text-center">
                 <p className="text-gray-400">
-                    © 2025 Web and Coding Club, IIT Bombay. All rights reserved.
+                    © 2026 Web and Coding Club, IIT Bombay. All rights reserved.
                 </p>
             </div>
         </footer>

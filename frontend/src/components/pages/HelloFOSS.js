@@ -37,25 +37,25 @@ const HelloFOSS = () => {
 
     const previousProjects = [
         {
-            name: "Hello-FOSS-SOC-Portal",
-            description: "A portal for Season of Code (SOC) to manage projects, applications, and mentorships for open-source initiatives.",
-            tags: ["JavaScript", "React", "Node.js", "Express"],
+            name: "Hello-FOSS-25_Code_Debugger",
+            description: "It is a terminal-integrated debugger which can provide personalized solutions and explanations to quickly identify code errors, acting as an on-demand tutor for absolute beginners",
+            tags: ["Python", "C++", "LangChain"],
             difficulty: "Intermediate",
-            repoLink: "https://github.com/wncc/Hello-FOSS-SOC-Portal"
+            repoLink: "https://github.com/wncc/Hello-FOSS-25_Code-Debugger"
         },
         {
-            name: "ML Diffusivity",
-            description: "A generative AI toolkit focusing on diffusion models and their applications.",
-            tags: ["Python", "PyTorch", "Machine Learning"],
+            name: "Hello-FOSS-25_Instiforum",
+            description: "InstiForum is a web application designed to facilitate discussions and information sharing within an institute community",
+            tags: ["React", "Next.js", "Supabase", "Tailwind CSS"],
             difficulty: "Advanced",
-            repoLink: "https://github.com/wncc/Hello-FOSS-ML-Diffusivity"
+            repoLink: "https://github.com/wncc/Hello-FOSS-25_Instiforum"
         },
         {
-            name: "PyThread.cpp",
-            description: "Parallel computing library that optimizes multi-threaded operations in Python.",
-            tags: ["C++", "Python", "Parallel Computing"],
+            name: "Hello-FOSS-25_Visionflow",
+            description: "Visionflow is an open-source Python package designed to automate and streamline the entire image classification workflow using TensorFlow and Keras",
+            tags: ["TensorFlow", "Python", "Keras"],
             difficulty: "Advanced",
-            repoLink: "https://github.com/wncc/Hello-Foss-PyThread.cpp"
+            repoLink: "https://github.com/wncc/Hello-FOSS-25_Visionflow"
         }
     ];
 
@@ -64,11 +64,11 @@ const HelloFOSS = () => {
         {/* Hero Section */}
         <section className="text-center space-y-6">
           <div className="bg-gradient-to-r from-cyan-400 to-blue-500 text-transparent bg-clip-text">
-            <h1 className="text-5xl font-bold">Hello FOSS 2025</h1>
+            <h1 className="text-5xl font-bold">Hello FOSS 2026</h1>
           </div>
           <div className="flex justify-center items-center mb-4">
             <span className="bg-cyan-500/20 text-cyan-400 px-4 py-1 rounded-full text-sm font-semibold">
-              October 1 - 31, 2025
+              October 1 - 31, 2026
             </span>
           </div>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto">
@@ -96,15 +96,15 @@ const HelloFOSS = () => {
           </div>
         </section>
 
-        {/* About Hello FOSS 2025 */}
+        {/* About Hello FOSS 2026 */}
         <section className="space-y-8">
           <h2 className="text-3xl font-bold text-white text-center">
-            About <span className="text-cyan-400">Hello FOSS 2025</span>
+            About <span className="text-cyan-400">Hello FOSS 2026</span>
           </h2>
           <div className="bg-gradient-to-r from-cyan-500/20 to-blue-500/20 rounded-xl p-6 text-gray-300">
             <p className="text-lg mb-4">
               WnCC, a student-led body, is hosting their annual Hello FOSS event
-              between October 1–31, 2025 at IIT Bombay. It is WnCC's flagship
+              between October 1–31, 2026 at IIT Bombay. It is WnCC's flagship
               month-long program that introduces Free and Open Source Software
               to beginners while advancing the skills of experienced
               contributors.
@@ -303,7 +303,7 @@ const HelloFOSS = () => {
               <div className="w-1/2 pr-12 text-right">
                 <div className="bg-gray-900/50 p-4 rounded-xl border border-cyan-500/20">
                   <h3 className="text-xl font-bold text-cyan-400">
-                    September 26, 2025
+                    September 26, 2026
                   </h3>
                   <p className="text-gray-300">Git101: An Introduction to GitHub</p>
                 </div>
@@ -318,7 +318,7 @@ const HelloFOSS = () => {
               <div className="w-1/2 pl-12">
                 <div className="bg-gray-900/50 p-4 rounded-xl border border-cyan-500/20">
                   <h3 className="text-xl font-bold text-cyan-400">
-                    October 1, 2025
+                    October 1, 2026
                   </h3>
                   <p className="text-gray-300">
                     Registration Begins
@@ -361,7 +361,7 @@ const HelloFOSS = () => {
               <div className="w-1/2 pl-12">
                 <div className="bg-gray-900/50 p-4 rounded-xl border border-cyan-500/20">
                   <h3 className="text-xl font-bold text-cyan-400">
-                    October 1-31, 2025
+                    October 1-31, 2026
                   </h3>
                   <p className="text-gray-300">Active Contribution Period</p>
                 </div>
@@ -372,7 +372,7 @@ const HelloFOSS = () => {
               <div className="w-1/2 pr-12 text-right">
                 <div className="bg-gray-900/50 p-4 rounded-xl border border-cyan-500/20">
                   <h3 className="text-xl font-bold text-cyan-400">
-                    October 31, 2025
+                    October 31, 2026
                   </h3>
                   <p className="text-gray-300">Closing Ceremony & Awards</p>
                 </div>
@@ -386,16 +386,16 @@ const HelloFOSS = () => {
         {/* Get Started Section */}
         <section className="bg-gradient-to-r from-cyan-500/20 to-blue-500/20 rounded-xl p-8 text-center">
           <h2 className="text-3xl font-bold text-white mb-6">
-            Join Hello FOSS 2025
+            Join Hello FOSS 2026
           </h2>
           <p className="text-xl text-gray-300 max-w-2xl mx-auto mb-8">
             Whether you're a beginner or an experienced developer, Hello FOSS
             has a track for you. Register now to be part of this exciting
             month-long journey into open source!
           </p>
-          <div className="flex flex-wrap justify-center gap-4">
+          {/* <div className="flex flex-wrap justify-center gap-4">
             <button className="bg-cyan-500 hover:bg-cyan-600 text-white px-6 py-3 rounded-lg flex items-center gap-2 transition-all">
-              <Github className="w-5 h-5" /> <a href="https://forms.gle/4Xw9t9EtfxUrVFWA6" target="_blank"> Register Now</a>
+              <Github className="w-5 h-5" /> <a href="https://forms.gle/4Xw9t9EtfxUrVFWA" target="_blank"> Register Now</a>
             </button>
             <button className="bg-gray-700 hover:bg-gray-600 text-white px-6 py-3 rounded-lg flex items-center gap-2 transition-all">
               <BookOpen className="w-5 h-5" /> Event Guidelines
@@ -403,7 +403,7 @@ const HelloFOSS = () => {
             <button className="bg-cyan-500 hover:bg-cyan-600 text-white px-6 py-3 rounded-lg flex items-center gap-2 transition-all">
               <Users className="w-5 h-5" /> <a href="https://chat.whatsapp.com/IfAF1Aq5jIdDtccsY2PLU6" target="_blank"> Join Whatsapp Group </a>
             </button>
-          </div>
+          </div> */}
         </section>
       </div>
     );

@@ -174,4 +174,4 @@ npm run build  # Creates optimized build/
 
 ---
 
-Built with React and Tailwind CSS for WnCC Hello FOSS 2025
+Built with React and Tailwind CSS for WnCC Hello FOSS 2026

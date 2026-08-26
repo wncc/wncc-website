@@ -41,7 +41,7 @@ const CodingCircuit = () => {
     {
       id: 2,
       title: "Coding Circuit Contest #2",
-      date: "January 24, 2026",
+      date: "January 24, 2025",
       time: "20:00 IST",
       duration: "3 hours",
       difficulty: "Medium",
@@ -51,7 +51,7 @@ const CodingCircuit = () => {
     {
       id: 3,
       title: "Coding Circuit Contest #3",
-      date: "January 31, 2026",
+      date: "January 31, 2025",
       time: "20:00 IST",
       duration: "3 hours",
       difficulty: "Hard",
